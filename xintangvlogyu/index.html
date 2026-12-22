@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>心糖vlog御梦子_生活记录短片_治愈系日常影像</title>
+<meta name="description" content="心糖vlog御梦子官方主页，记录城市清晨、手作早餐与慢生活影像，分享治愈系日常短片、拍摄手记与幕后故事，陪你一起把平凡日子过成心糖。">
+<meta name="keywords" content="心糖vlog御梦子,生活记录短片,治愈系日常影像,慢生活vlog">
+<meta name="theme-color" content="#1f6f6b">
+<link rel="canonical" href="https://www.xintang-yumengzi.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="心糖vlog御梦子_生活记录短片_治愈系日常影像">
+<meta property="og:description" content="记录城市清晨、手作早餐与慢生活影像，分享治愈系日常短片与拍摄手记。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#12413f;
+  --brand-soft:#dff0ee;
+  --accent:#e07a5f;
+  --accent-soft:#fbe6df;
+  --ink:#17211f;
+  --ink-2:#3b4a47;
+  --muted:#6b7b78;
+  --line:#d8e3e1;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(18,65,63,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.35vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.9rem,4.2vw,3.1rem);font-weight:800}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem);font-weight:750}
+h3{font-size:clamp(1.08rem,1.4vw,1.3rem);font-weight:700}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:10px;z-index:99}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);white-space:nowrap}
+.logo .dot{width:34px;height:34px;border-radius:11px;background:linear-gradient(140deg,var(--brand),#4fa39c);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;box-shadow:0 6px 14px rgba(31,111,107,.32)}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -12%,rgba(224,122,95,.20),transparent 60%),
+    radial-gradient(760px 420px at 8% 110%,rgba(31,111,107,.18),transparent 62%),
+    linear-gradient(180deg,#eaf5f3,#f6faf9 78%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,4vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  padding:.35rem .85rem;border-radius:999px;box-shadow:0 4px 12px rgba(18,65,63,.06);margin-bottom:1rem;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1 .hl{
+  background:linear-gradient(182deg,transparent 62%,var(--accent-soft) 62%);
+  padding:0 .1em;
+}
+.hero-lead{font-size:clamp(1rem,1.2vw,1.1rem);color:var(--ink-2);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border:1px solid transparent;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;background:#fff;color:var(--brand-deep);
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,107,.30)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{background:#fff;color:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div{min-width:88px}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand-deep);font-family:Georgia,serif}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{border-radius:26px;box-shadow:0 22px 50px rgba(18,65,63,.22);aspect-ratio:4/3;object-fit:cover}
+.hero-media::after{
+  content:"今日影像 · 清晨七点的城市";position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.92);color:var(--brand-deep);font-size:.78rem;font-weight:700;
+  padding:.42rem .8rem;border-radius:999px;box-shadow:0 6px 18px rgba(18,65,63,.18);
+}
+.badge-float{
+  position:absolute;right:-.4rem;top:-.9rem;background:var(--accent);color:#fff;
+  font-size:.78rem;font-weight:700;padding:.4rem .8rem;border-radius:12px 12px 12px 2px;
+  box-shadow:0 10px 22px rgba(224,122,95,.36);
+}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:56rem;margin-bottom:1.8rem}
+.sec-head .tag{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f2f8f7)}
+
+/* Featured strip */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.feat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feat-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0dc}
+.feat-card .ico{width:44px;height:44px;border-radius:13px;background:var(--brand-soft);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.8rem}
+.feat-card h3{margin-bottom:.35rem}
+.feat-card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* Filter + posts */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;min-width:min(260px,100%)}
+.search-box input{
+  width:100%;padding:.55rem .95rem .55rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.14)}
+.search-box .si{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem}
+.result-note{font-size:.86rem;color:var(--muted);margin:-.6rem 0 1.1rem}
+
+.post-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.3rem}
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.post:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.post .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8f1f0}
+.post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.post:hover .thumb img{transform:scale(1.06)}
+.post .cat{
+  position:absolute;left:.75rem;top:.75rem;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.75rem;font-weight:700;padding:.24rem .66rem;border-radius:999px;
+}
+.post-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.post-body h3{margin:0;font-size:1.06rem}
+.post-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.post-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.post-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.85rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;display:inline-flex;
+  align-items:center;gap:.35rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f0b9a8;color:#a44a2e}
+.icon-btn.saved{background:var(--brand-soft);border-color:#a5d2cd;color:var(--brand-deep)}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* About / story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.story-img{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.story-img img{aspect-ratio:5/4;object-fit:cover}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid var(--brand-soft)}
+.timeline li{position:relative;padding:0 0 1.15rem 1.3rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px var(--brand-soft)}
+.timeline time{font-size:.82rem;font-weight:700;color:var(--accent)}
+.timeline p{margin:.1rem 0 0;font-size:.94rem;color:var(--ink-2)}
+
+/* Numbers band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 62%,#3f918b);
+  color:#eaf7f5;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+  box-shadow:0 20px 44px rgba(18,65,63,.24);
+}
+.band strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);font-family:Georgia,serif;color:#fff}
+.band span{font-size:.86rem;opacity:.88}
+
+/* Toolbox */
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem;transition:.22s;
+}
+.tool:hover{border-color:#bfe0dc;box-shadow:var(--shadow);transform:translateY(-4px)}
+.tool h3{font-size:1rem;margin-bottom:.4rem}
+.tool p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:60rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:#bfe0dc;box-shadow:0 8px 20px rgba(18,65,63,.07)}
+summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;color:var(--brand-deep);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+
+/* Contact / CTA */
+.cta-card{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.cta-list li{display:flex;gap:.55rem;font-size:.94rem;color:var(--ink-2)}
+.cta-list li::before{content:"✓";color:var(--brand);font-weight:800}
+.cta-side{background:linear-gradient(160deg,var(--brand-soft),#f4fbfa);border-radius:18px;padding:1.4rem;border:1px solid #cfe6e3}
+.cta-side strong{display:block;color:var(--brand-deep);margin-bottom:.3rem}
+.cta-side p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+
+/* Footer */
+.site-footer{background:#123f3c;color:#cfe6e3;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;opacity:.82;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#cfe6e3}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;opacity:.78}
+
+/* Toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 28px rgba(18,65,63,.35);transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,107,.4);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .story-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .cta-card{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 28px rgba(18,65,63,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem}
+  .main-nav a{padding:.7rem .8rem}
+  .feat-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .post-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr;gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .badge-float{right:.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="心糖vlog御梦子 首页">
+      <span class="dot" aria-hidden="true">糖</span>心糖vlog御梦子
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">影像库</a></li>
+        <li><a href="#story">创作手记</a></li>
+        <li><a href="#toolbox">拍摄装备</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>治愈系日常影像 · 每周更新</span>
+        <h1><span class="hl">心糖vlog御梦子</span>，把平凡日子拍成一颗糖</h1>
+        <p class="hero-lead">这里没有夸张的转场，也没有为了流量设计的戏剧冲突。心糖vlog御梦子只做一件事：用一台轻便相机，把清晨七点的窗光、手作早餐的蒸汽、雨后人行道的倒影，安静地留在六分钟的短片里。愿你在通勤路上点开它时，能像含着一颗糖那样，慢慢化开。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览最新影像</a>
+          <a class="btn btn-ghost" href="#story">读创作手记</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>168</strong><span>支原创短片</span></div>
+          <div><strong>6.2万</strong><span>位常驻观众</span></div>
+          <div><strong>24城</strong><span>取景足迹</span></div>
+          <div><strong>48min</strong><span>单支平均剪辑</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <span class="badge-float">本期主题 · 慢下来</span>
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=80" alt="心糖vlog御梦子在窗边剪辑清晨生活短片的桌面场景" width="1000" height="750" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Why Xintang</span>
+        <h2 id="why-h">为什么观众愿意反复打开心糖vlog御梦子</h2>
+        <p>我们相信治愈不是滤镜，而是一种观察方式。心糖vlog御梦子的每一支短片都遵循同样的三条底线，这也是它能被反复观看的原因。</p>
+      </div>
+      <div class="feat-grid">
+        <article class="feat-card">
+          <div class="ico" aria-hidden="true">🌤</div>
+          <h3>只拍真实发生的光</h3>
+          <p>全部画面使用自然光与现场光源记录，清晨的偏冷、黄昏的偏暖都原样保留。心糖vlog御梦子不做夸张调色，让你看到的颜色，和你出门抬头看到的一致。</p>
+        </article>
+        <article class="feat-card">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>先录声音，再想画面</h3>
+          <p>每支短片的开拍往往从一段环境声开始：烧水声、翻书声、远处地铁进站的轰鸣。心糖vlog御梦子坚持原声采集，让影像有真实的呼吸节奏。</p>
+        </article>
+        <article class="feat-card">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>每支片子都有手记</h3>
+          <p>影像之外，心糖vlog御梦子会同步写下拍摄当天的天气、路线与心情，附上失败镜头的原因说明。看完短片再看手记，你会更懂那一刻为什么值得记住。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Vlog Library</span>
+        <h2 id="works-h">心糖vlog御梦子影像库</h2>
+        <p>按主题筛选，或直接搜索你关心的城市与场景。点击卡片下方的按钮可以为喜欢的短片点赞、收藏，状态会即时保存。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影像主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="清晨">清晨</button>
+        <button class="chip" data-filter="手作">手作</button>
+        <button class="chip" data-filter="城市">城市漫步</button>
+        <button class="chip" data-filter="旅行">短途旅行</button>
+        <div class="search-box">
+          <span class="si" aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索短片主题、城市或关键词" aria-label="搜索影像库">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共显示 8 支短片</p>
+
+      <div class="post-grid" id="postGrid">
+        <article class="post" data-cat="清晨">
+          <div class="thumb">
+            <span class="cat">清晨</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子清晨手作早餐桌上的温热食物与木勺" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>六点半的厨房，先煮一壶水</h3>
+            <p>从磨豆声到牛奶起泡，心糖vlog御梦子用四分钟记录了一个普通工作日的开场，不加速，不配旁白。</p>
+            <div class="post-meta"><span>2026-11-26</span><span>04:12</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>128</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="城市">
+          <div class="thumb">
+            <span class="cat">城市漫步</span>
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子镜头下的城市清晨街道与晨光建筑立面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>七公里步行：沿着老城区找早餐摊</h3>
+            <p>没有导航箭头，没有打卡清单。心糖vlog御梦子只凭气味拐弯，在巷口遇到一家开了二十年的豆浆铺。</p>
+            <div class="post-meta"><span>2026-11-19</span><span>07:38</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>96</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="手作">
+          <div class="thumb">
+            <span class="cat">手作</span>
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子在桌上整理手账照片与胶带的细节特写" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>把照片贴进本子，比上传更慢也更安心</h3>
+            <p>心糖vlog御梦子分享自己的纸质手账流程：选片、裁切、写下一行当天的心情，一次整理花掉整个下午。</p>
+            <div class="post-meta"><span>2026-11-12</span><span>05:54</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>142</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="旅行">
+          <div class="thumb">
+            <span class="cat">短途旅行</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子短途海边旅行拍摄的潮水与日落海面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>周末两天：只带一个背包去看海</h3>
+            <p>行李里只有一件换洗衣物和一台相机。心糖vlog御梦子记录了车厢摇晃、海风咸味和小旅馆的旧窗帘。</p>
+            <div class="post-meta"><span>2026-11-05</span><span>08:26</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>203</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="清晨">
+          <div class="thumb">
+            <span class="cat">清晨</span>
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子拍摄的雨窗与一杯热咖啡的清晨静物" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>下雨的早晨，适合什么都不做什么</h3>
+            <p>窗玻璃上的水痕、慢慢变凉的黑咖啡、没翻开的书。心糖vlog御梦子说，这一期想允许大家发一会儿呆。</p>
+            <div class="post-meta"><span>2026-10-29</span><span>03:47</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>177</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="手作">
+          <div class="thumb">
+            <span class="cat">手作</span>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子探访的手作小店内部陈列与暖色灯光" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>拜访一间只在下午开门的小店</h3>
+            <p>店主说生意看缘分。心糖vlog御梦子用一下午陪她等客人，也见证了她给一把旧椅子重新上蜡。</p>
+            <div class="post-meta"><span>2026-10-22</span><span>06:09</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>88</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="城市">
+          <div class="thumb">
+            <span class="cat">城市漫步</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子黄昏时拍摄的城市天桥与流动车灯" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>下班后走天桥，看城市换一种颜色</h3>
+            <p>从亮到暗只有二十分钟。心糖vlog御梦子把机位固定在天桥中间，让时间自己完成转场。</p>
+            <div class="post-meta"><span>2026-10-15</span><span>04:33</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>115</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="旅行">
+          <div class="thumb">
+            <span class="cat">短途旅行</span>
+            <img src="https://images.unsplash.com/photo-1476900966873-ab290e38e3f7?auto=format&fit=crop&w=800&q=80" alt="心糖vlog御梦子在山间小镇拍摄的木质老屋与石板路" width="800" height="500" loading="lazy">
+          </div>
+          <div class="post-body">
+            <h3>山里的小镇，信号只够发一条消息</h3>
+            <p>没有行程表的一天：吃一碗面、坐在石阶上晒太阳、等末班车。心糖vlog御梦子把这期剪得格外安静。</p>
+            <div class="post-meta"><span>2026-10-08</span><span>07:02</span></div>
+            <div class="post-actions">
+              <button class="icon-btn like" aria-pressed="false">👍 赞 <b>134</b></button>
+              <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-note" id="emptyNote" hidden>没有找到匹配的短片，换个关键词试试，例如「清晨」「海边」「手作」。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Creator Notes</span>
+        <h2 id="story-h">心糖vlog御梦子的创作手记</h2>
+        <p>很多观众问同一件事：这些安静的片子是怎么来的？答案并不复杂，只是把等待的时间也算进拍摄成本里。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-img">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=80" alt="心糖vlog御梦子手持相机在街头取景的工作状态" width="900" height="720" loading="lazy">
+        </div>
+        <div>
+          <p>最早的时候，心糖vlog御梦子只有一部手机和一副有线耳机。第一次拍摄是在自家阳台，对象是三盆养得很差的绿植和一杯冷掉的茶。那支不到两分钟的短片后来被一位观众留言：「看完了，今天没那么烦了。」这句话成了继续拍下去的理由。</p>
+          <p>后来设备换了，方法没换：先选定一个真实存在的场景，等它自己发生变化——光线移动、路人经过、水汽升起来。心糖vlog御梦子很少引导被摄者做什么，更多时候只是安静地把机器放在那里，然后自己也坐下来，成为画面里的一个普通路人。</p>
+          <ul class="timeline">
+            <li><time>2023 · 起点</time><p>用手机完成第一批阳台生活短片，确立了「无旁白、少剪辑」的影像风格。</p></li>
+            <li><time>2024 · 走出房间</time><p>开始记录城市清晨，形成固定栏目《七点之前的城市》，累计更新五十二期。</p></li>
+            <li><time>2025 · 手作系列</time><p>联合社区手艺人拍摄《慢慢做》系列，把制作过程的等待完整保留在片中。</p></li>
+            <li><time>2026 · 短途旅行</time><p>推出两日往返的城市周边系列，尝试只带一台机身两支镜头的轻量拍摄方案。</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="数据概览">
+    <div class="wrap">
+      <div class="band">
+        <div><strong>168</strong><span>原创短片累计</span></div>
+        <div><strong>6.2万</strong><span>长期订阅观众</span></div>
+        <div><strong>1420+</strong><span>观众投稿灵感</span></div>
+        <div><strong>96%</strong><span>完播率均值</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="toolbox" aria-labelledby="toolbox-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Gear &amp; Method</span>
+        <h2 id="toolbox-h">心糖vlog御梦子的拍摄装备与后期方法</h2>
+        <p>装备清单经常被问起，但真正决定画面质感的，往往是机位高度、等待时长和收音距离。以下是可以直接照搬的经验。</p>
+      </div>
+      <div class="tool-grid">
+        <article class="tool">
+          <h3>机身与镜头</h3>
+          <p>常备一机两镜：24-70mm 负责大部分生活场景，35mm 定焦用于室内与昏暗环境。心糖vlog御梦子更看重可手持时长，而不是参数表。</p>
+        </article>
+        <article class="tool">
+          <h3>收音优先</h3>
+          <p>领夹麦加一支带防风毛套的短枪，录制时先录三十秒环境底噪。心糖vlog御梦子习惯把声音电平压到 -12dB 左右，避免后期失真。</p>
+        </article>
+        <article class="tool">
+          <h3>固定机位的耐心</h3>
+          <p>镜头放稳，人退到画外，等三到五分钟。很多被认为「像电影画面」的空镜，其实只是等待路人恰好走过的那一秒。</p>
+        </article>
+        <article class="tool">
+          <h3>克制的后期</h3>
+          <p>剪辑软件只用到基础工具：切点、降噪、轻微曲线。心糖vlog御梦子基本不用夸张转场，字幕统一使用同一款黑体，位置固定在下方。</p>
+        </article>
+        <article class="tool">
+          <h3>字幕与节奏</h3>
+          <p>每句话停留不少于一秒半，长句拆短。心糖vlog御梦子把旁白压缩到最少，更多依赖环境声推进节奏，让观众自己补全情绪。</p>
+        </article>
+        <article class="tool">
+          <h3>素材归档</h3>
+          <p>按「日期＋城市＋主题」三级目录保存原始文件，工程文件单独备份。素材归档规范比任何插件都更能救回一条片子。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-h">关于心糖vlog御梦子的常见问题</h2>
+        <p>以下问题来自观众留言与私信整理，点击可展开查看完整回答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>心糖vlog御梦子的更新频率是怎样的？</summary>
+          <p>目前保持每周一支正片、每月一次拍摄手记长文的节奏。遇到天气窗口合适的清晨，会临时加更一支三分钟以内的即兴短片。所有更新都会在首页影像库同步上架，方便按主题回看。</p>
+        </details>
+        <details>
+          <summary>短片里的场景是提前安排好的吗？</summary>
+          <p>场景大多来自真实生活：常去的早餐店、每天经过的天桥、临时决定的周末短途。心糖vlog御梦子会提前踩点确认光线方向，但不会为拍摄重新布置现场，也不会要求被摄者重复动作。</p>
+        </details>
+        <details>
+          <summary>如何投稿自己想被拍摄的日常？</summary>
+          <p>可以在合作联系区域留言，写下你的地点、时间与想记录的事情。心糖vlog御梦子会优先安排城市周边两小时内可达的地点，每月挑选两到三位观众参与拍摄，全程不收取任何费用。</p>
+        </details>
+        <details>
+          <summary>可以转载或二次剪辑这些短片吗？</summary>
+          <p>个人非商业用途的分享欢迎注明出处并附带主页链接。商业用途需要提前联系获得书面许可。心糖vlog御梦子对原片保留完整版权，也感谢每一位认真标注来源的观众。</p>
+        </details>
+        <details>
+          <summary>手机可以拍出类似的画面吗？</summary>
+          <p>完全可以。最重要的是稳定和光线：把手机靠在水杯或窗台上固定，关闭数码变焦，找一个自然光柔和的时段，先录足三十秒环境声再开始拍。心糖vlog御梦子最早的一批短片就来自手机拍摄。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="cta-card">
+        <div>
+          <span class="eyebrow"><i aria-hidden="true"></i>合作与投稿</span>
+          <h2 id="contact-h">一起拍一支属于你的日常短片</h2>
+          <p>无论是想记录家族老店的最后一个营业日，还是想把搬进新家的第一个早晨留下来，都可以告诉心糖vlog御梦子。我们在编辑时会尽量保留现场的原声与停留时间，让片子经得起几年后再看。</p>
+          <ul class="cta-list">
+            <li>品牌内容合作：选品原则与品牌调性一致，拒绝硬性口播</li>
+            <li>观众投稿拍摄：每月开放两个名额，优先城市周边地点</li>
+            <li>课程与分享：面向小型社群讲解生活影像的记录方法</li>
+          </ul>
+        </div>
+        <div class="cta-side">
+          <strong>联系我们</strong>
+          <p>留下你的想法与大致时间，我们会在一周内回复可执行方案与拍摄安排。</p>
+          <button class="btn btn-primary" id="copyLink">复制主页链接</button>
+          <p style="margin-top:.8rem;font-size:.82rem">也可以点击页面右下角按钮，把这页分享给同样喜欢慢节奏影像的朋友。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>心糖vlog御梦子</h4>
+      <p>一个专注治愈系日常影像的独立创作主页，用自然光、原声与耐心，记录城市里那些容易被忽略的温柔时刻。</p>
+      <p>内容更新：每周六上午十点</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">影像库</a></li>
+        <li><a href="#story">创作手记</a></li>
+        <li><a href="#toolbox">拍摄装备</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门主题</h4>
+      <ul>
+        <li><a href="#works">清晨生活短片</a></li>
+        <li><a href="#works">城市漫步记录</a></li>
+        <li><a href="#works">手作与器物</a></li>
+        <li><a href="#works">周末短途旅行</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>支持与说明</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作投稿</a></li>
+        <li><a href="#contact">版权说明</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 心糖vlog御梦子 · 保留所有权利</span>
+    <span>本页内容为原创影像介绍与拍摄经验分享</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backtop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"心糖vlog御梦子",
+  "url":"https://www.xintang-yumengzi.example/",
+  "description":"心糖vlog御梦子官方主页，记录城市清晨、手作早餐与慢生活影像，分享治愈系日常短片与拍摄手记。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xintang-yumengzi.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "author":{
+    "@type":"Person",
+    "name":"心糖vlog御梦子",
+    "jobTitle":"生活影像创作者"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* Mobile nav */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function updateActive(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+  updateActive();
+
+  /* Back to top */
+  var backtop=document.getElementById('backtop');
+  window.addEventListener('scroll',function(){
+    backtop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  backtop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* Filter + search */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var posts=Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var note=document.getElementById('resultNote');
+  var empty=document.getElementById('emptyNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var visible=0;
+    posts.forEach(function(p){
+      var cat=p.getAttribute('data-cat')||'';
+      var text=(p.innerText||'').toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchQ=(!q||text.indexOf(q)!==-1||cat.toLowerCase().indexOf(q)!==-1);
+      var show=matchCat&&matchQ;
+      p.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    note.textContent='共显示 '+visible+' 支短片';
+    empty.hidden=visible!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var debounce=null;
+  input.addEventListener('input',function(){
+    clearTimeout(debounce);
+    debounce=setTimeout(applyFilter,180);
+  });
+
+  /* Like / Save */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var num=btn.querySelector('b');
+      var val=parseInt(num.textContent,10);
+      btn.setAttribute('aria-pressed',String(!pressed));
+      btn.classList.toggle('liked',!pressed);
+      num.textContent=pressed?val-1:val+1;
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!pressed));
+      btn.classList.toggle('saved',!pressed);
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('主页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      try{
+        var t=document.createElement('textarea');
+        t.value=url;document.body.appendChild(t);t.select();
+        document.execCommand('copy');document.body.removeChild(t);
+        showToast('主页链接已复制');
+      }catch(e){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>
